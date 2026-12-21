@@ -1,0 +1,26 @@
+name: Validate JSON data
+
+on:
+  push:
+    paths:
+      - "data/**/*.json"
+  pull_request:
+    paths:
+      - "data/**/*.json"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JSON files
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          for path in Path("data").glob("**/*.json"):
+              with path.open("utf-8") as source:
+                  json.load(source)
+              print(f"valid: {path}")
+          PY

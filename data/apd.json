@@ -1,0 +1,24 @@
+[
+  {
+    "id": "APD-001",
+    "nama": "Full Body Harness",
+    "merk": "Petzl",
+    "tipe": "Newton",
+    "serial": "SN-001",
+    "tahun": 2025,
+    "exp": "2028-12-31",
+    "kondisi": "Baik",
+    "unit": "UPT Madiun"
+  },
+  {
+    "id": "APD-002",
+    "nama": "Tester Tegangan",
+    "merk": "Fluke",
+    "tipe": "17B+",
+    "serial": "SN-002",
+    "tahun": 2024,
+    "exp": "2027-06-30",
+    "kondisi": "Baik",
+    "unit": "ULTG Madiun"
+  }
+]

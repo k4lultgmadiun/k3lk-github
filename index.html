@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123a4a">
+  <title>Portal K3LK</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">K3</div>
+        <div><strong>Portal K3LK</strong><small>GitHub Edition</small></div>
+      </div>
+      <nav id="nav"></nav>
+      <button id="logoutBtn" class="logout" type="button" hidden>Keluar</button>
+    </aside>
+    <main>
+      <header class="topbar">
+        <button id="menuBtn" class="menu-btn" type="button" aria-label="Buka menu">Menu</button>
+        <div>
+          <small>Aktif</small>
+          <strong id="activeUser">Belum login</strong>
+        </div>
+      </header>
+      <section id="content" class="content"></section>
+    </main>
+  </div>
+  <script src="app.js?v=6"></script>
+</body>
+</html>
